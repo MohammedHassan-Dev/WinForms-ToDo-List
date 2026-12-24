@@ -1,9 +1,0 @@
-C:\Users\delmx\source\repos\ToDoList_Buisness\bin\Debug\ToDoList_Buisness.dll
-C:\Users\delmx\source\repos\ToDoList_Buisness\bin\Debug\ToDoList_Buisness.pdb
-C:\Users\delmx\source\repos\ToDoList_Buisness\bin\Debug\ToDoList_DataAccess.dll
-C:\Users\delmx\source\repos\ToDoList_Buisness\bin\Debug\ToDoList_DataAccess.pdb
-C:\Users\delmx\source\repos\ToDoList_Buisness\obj\Debug\ToDoList_Buisness.csproj.AssemblyReference.cache
-C:\Users\delmx\source\repos\ToDoList_Buisness\obj\Debug\ToDoList_Buisness.csproj.CoreCompileInputs.cache
-C:\Users\delmx\source\repos\ToDoList_Buisness\obj\Debug\ToDoList.DF859B7C.Up2Date
-C:\Users\delmx\source\repos\ToDoList_Buisness\obj\Debug\ToDoList_Buisness.dll
-C:\Users\delmx\source\repos\ToDoList_Buisness\obj\Debug\ToDoList_Buisness.pdb
