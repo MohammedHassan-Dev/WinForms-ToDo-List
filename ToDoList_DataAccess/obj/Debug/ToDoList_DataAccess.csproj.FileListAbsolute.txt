@@ -1,0 +1,6 @@
+C:\Users\delmx\source\repos\ToDoList_DataAccess\bin\Debug\ToDoList_DataAccess.dll
+C:\Users\delmx\source\repos\ToDoList_DataAccess\bin\Debug\ToDoList_DataAccess.pdb
+C:\Users\delmx\source\repos\ToDoList_DataAccess\obj\Debug\ToDoList_DataAccess.csproj.AssemblyReference.cache
+C:\Users\delmx\source\repos\ToDoList_DataAccess\obj\Debug\ToDoList_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\delmx\source\repos\ToDoList_DataAccess\obj\Debug\ToDoList_DataAccess.dll
+C:\Users\delmx\source\repos\ToDoList_DataAccess\obj\Debug\ToDoList_DataAccess.pdb
