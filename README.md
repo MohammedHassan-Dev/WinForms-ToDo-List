@@ -2,7 +2,7 @@
 
 A clean, category-driven desktop task manager built with **C#** and **Windows Forms**, structured around layered separation and reusable UI components.
 
-##  Screens & UI Highlights
+## Screens & UI Highlights
 * **Welcome Screen:** Entry view (`Start`) introducing the app with a calm, focused layout.
 * **Main Menu Categories:** Quick navigation across **Personal**, **Business**, **Sport**, **Shopping**, **Work**, and **All**.
 * **Filtered Task Views:** Dedicated views (such as *All List*, *Business List*, and *Personal List*) with date selection, **Add Task**, and **Save Task** actions.
@@ -14,9 +14,9 @@ A clean, category-driven desktop task manager built with **C#** and **Windows Fo
 | :---: | :---: | :---: |
 | ![Welcome Screen](UI-Image-Project-TodoList/Screenshot%202026-12-25%20214124.png) | ![Main Menu](UI-Image-Project-TodoList/Screenshot%202026-12-25%20214417.png) | ![All List](UI-Image-Project-TodoList/Screenshot%202026-12-25%20214648.png) |
 
-| Business List | Personal List |
+| Business List | All List |
 | :---: | :---: |
-| ![Business List](UI-Image-Project-TodoList/Screenshot%202026-12-25%20214939.png) | ![Personal List](UI-Image-Project-TodoList/Screenshot%202026-12-29%20181557.png) |
+| ![Business List](UI-Image-Project-TodoList/Screenshot%202026-12-25%20214939.png) | ![All List](UI-Image-Project-TodoList/Screenshot%202026-12-29%20181557.png) |
 
 ## Project Structure
 * **`To Do List`** — Windows Forms presentation layer, forms, layout helpers, and reusable `UserControl` components.
